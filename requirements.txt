@@ -1,0 +1,3 @@
+fastembed>=0.9,<0.10
+numpy>=1.26
+snowballstemmer>=3.0
